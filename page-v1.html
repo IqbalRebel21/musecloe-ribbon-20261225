@@ -2,38 +2,65 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Rowmend</title>
+<title>Already There</title>
 <style>
-  body{margin:0;background:#f7f3e8;color:#1d2a22;font-family:Georgia,serif}
-  main{max-width:640px;margin:0 auto;padding:48px 28px}
-  .kicker{font-family:monospace;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#2e7d4f}
-  h1{font-size:52px;line-height:1.02;margin:10px 0 14px}
-  .lede{font-size:21px;line-height:1.45}
-  .price{display:inline-block;background:#1d2a22;color:#f7f3e8;padding:10px 16px;border-radius:999px;font-family:monospace;font-size:16px;margin:14px 0 26px}
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .card{background:#fffdf6;border:1px solid #ddd3ba;border-radius:14px;padding:18px}
-  .card h2{font-size:15px;font-family:monospace;text-transform:uppercase;letter-spacing:.12em;margin:0 0 8px;color:#2e7d4f}
-  .card p{margin:0;line-height:1.55}
-  .rule{margin-top:26px;border-top:2px solid #1d2a22;padding-top:16px;font-size:18px;line-height:1.5}
+  body{margin:0;background:#f4efe6;color:#26303a;font-family:Georgia,serif}
+  main{max-width:620px;margin:0 auto;padding:52px 30px}
+  .kicker{font-family:monospace;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#b4552d;margin:0}
+  h1{font-size:52px;line-height:1.02;margin:12px 0 14px;font-weight:normal}
+  h1 em{color:#b4552d}
+  .lede{font-size:20px;line-height:1.5;margin:0}
+  .price{display:inline-block;background:#26303a;color:#f4efe6;padding:9px 16px;border-radius:999px;font-family:monospace;font-size:15px;margin:18px 0 26px}
+  .walls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 24px}
+  .wall{background:#fffdf7;border:1px solid #ddd2bd;border-radius:14px;padding:16px}
+  .wall svg{display:block;width:100%;height:auto}
+  .stamp{font-family:monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8a7a5c;margin:10px 0 0;text-align:center}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:#fffdf7;border:1px solid #ddd2bd;border-radius:14px;padding:16px 18px}
+  .card h2{font-size:13px;font-family:monospace;text-transform:uppercase;letter-spacing:.14em;margin:0 0 8px;color:#b4552d}
+  .card p{margin:0;line-height:1.55;font-size:16px}
 </style>
 </head>
 <body>
 <main>
-  <p class="kicker">Rowmend</p>
-  <h1>Your month of sales, in columns that add up.</h1>
-  <p class="lede">For solo online sellers who reconcile sales by hand: send one messy sales spreadsheet, get back a clean ledger — duplicates removed, dates and totals in one format, ready to file.</p>
-  <p class="price">$14 per file · up to 2,000 rows</p>
-  <div class="cols">
-    <div class="card">
-      <h2>You send</h2>
-      <p>One CSV or XLSX export of your sales, exactly as it comes out of your shop. Mixed date formats and repeated rows are fine.</p>
+  <p class="kicker">Already There</p>
+  <h1>The scuff was <em>already there.</em></h1>
+  <p class="lede">For renters moving out: your move-in and move-out photos become one dated, room-by-room record.</p>
+  <p class="price">$12 per home · up to 60 photos</p>
+  <div class="walls">
+    <div class="wall">
+      <svg viewBox="0 0 200 130" role="img" aria-label="A wall with a window and a scuff mark">
+        <rect x="8" y="8" width="184" height="114" rx="6" fill="#efe7d7"/>
+        <rect x="118" y="24" width="52" height="66" fill="#cfe0e8" stroke="#26303a" stroke-width="3"/>
+        <line x1="144" y1="24" x2="144" y2="90" stroke="#26303a" stroke-width="3"/>
+        <path d="M52 66 q10 -8 20 0 q-10 6 -20 0" fill="none" stroke="#7a6a52" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="62" cy="66" r="22" fill="none" stroke="#b4552d" stroke-width="3" stroke-dasharray="5 4"/>
+        <line x1="8" y1="106" x2="192" y2="106" stroke="#c9b995" stroke-width="4"/>
+      </svg>
+      <p class="stamp">Move-in</p>
     </div>
-    <div class="card">
-      <h2>You get back</h2>
-      <p>One clean CSV ledger plus a short change log, by the next business day. Every removed or changed row is listed in the log.</p>
+    <div class="wall">
+      <svg viewBox="0 0 200 130" role="img" aria-label="The same wall later, same scuff mark">
+        <rect x="8" y="8" width="184" height="114" rx="6" fill="#efe7d7"/>
+        <rect x="118" y="24" width="52" height="66" fill="#cfe0e8" stroke="#26303a" stroke-width="3"/>
+        <line x1="144" y1="24" x2="144" y2="90" stroke="#26303a" stroke-width="3"/>
+        <path d="M52 66 q10 -8 20 0 q-10 6 -20 0" fill="none" stroke="#7a6a52" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="62" cy="66" r="22" fill="none" stroke="#b4552d" stroke-width="3" stroke-dasharray="5 4"/>
+        <line x1="8" y1="106" x2="192" y2="106" stroke="#c9b995" stroke-width="4"/>
+      </svg>
+      <p class="stamp">Move-out</p>
     </div>
   </div>
-  <p class="rule">Rows we cannot read with confidence are flagged for you, never guessed. A ledger you cannot trust is just a prettier mess.</p>
+  <div class="cols">
+    <div class="card">
+      <h2>You give</h2>
+      <p>Both photo sets, exactly as taken — no sorting, no renaming.</p>
+    </div>
+    <div class="card">
+      <h2>You get</h2>
+      <p>Matched pairs and a change list: pre-existing, new, and uncertain flagged, never guessed.</p>
+    </div>
+  </div>
 </main>
 </body>
 </html>

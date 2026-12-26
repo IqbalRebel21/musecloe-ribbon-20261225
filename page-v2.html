@@ -2,56 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Rowmend</title>
+<title>Already There</title>
 <style>
-  body{margin:0;background:#f7f3e8;color:#1d2a22;font-family:Georgia,serif}
-  main{max-width:640px;margin:0 auto;padding:44px 28px}
-  .kicker{font-family:monospace;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#2e7d4f}
-  h1{font-size:48px;line-height:1.02;margin:10px 0 12px}
-  .lede{font-size:20px;line-height:1.45;margin:0}
-  .price{display:inline-block;background:#1d2a22;color:#f7f3e8;padding:9px 15px;border-radius:999px;font-family:monospace;font-size:15px;margin:14px 0 22px}
-  .example{background:#fffdf6;border:1px solid #ddd3ba;border-radius:14px;padding:18px 20px}
-  .example h2{font-size:14px;font-family:monospace;text-transform:uppercase;letter-spacing:.12em;margin:0 0 12px;color:#2e7d4f}
-  .rows{font-family:monospace;font-size:14.5px;line-height:1.75;white-space:pre-wrap}
-  .dup{color:#a33;text-decoration:line-through}
-  .clean{color:#14532d;font-weight:bold}
-  .flag{color:#9a6a00}
-  .log{border-top:1px dashed #cbbf9e;margin-top:12px;padding-top:10px;font-size:16px;line-height:1.5}
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-  .card{background:#fffdf6;border:1px solid #ddd3ba;border-radius:14px;padding:16px 18px}
-  .card h2{font-size:14px;font-family:monospace;text-transform:uppercase;letter-spacing:.12em;margin:0 0 8px;color:#2e7d4f}
-  .card p{margin:0;line-height:1.55}
-  .rule{margin-top:22px;border-top:2px solid #1d2a22;padding-top:14px;font-size:17px;line-height:1.5}
+  body{margin:0;background:#f4efe6;color:#26303a;font-family:Georgia,serif}
+  main{max-width:620px;margin:0 auto;padding:48px 30px}
+  .kicker{font-family:monospace;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#b4552d;margin:0}
+  h1{font-size:50px;line-height:1.02;margin:12px 0 14px;font-weight:normal}
+  h1 em{color:#b4552d}
+  .lede{font-size:20px;line-height:1.5;margin:0}
+  .price{display:inline-block;background:#26303a;color:#f4efe6;padding:9px 16px;border-radius:999px;font-family:monospace;font-size:15px;margin:18px 0 24px}
+  .example{background:#fffdf7;border:1px solid #ddd2bd;border-radius:16px;padding:20px 22px}
+  .example h2{font-size:13px;font-family:monospace;text-transform:uppercase;letter-spacing:.14em;margin:0 0 14px;color:#b4552d}
+  .walls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+  .wall{background:#f7f1e3;border:1px solid #e3d7bd;border-radius:12px;padding:12px}
+  .wall svg{display:block;width:100%;height:auto}
+  .rows{font-size:17px;line-height:1.65;margin:0}
+  .rows b{color:#14532d}
+  .new{color:#9a6a00}
+  .gives{margin-top:18px;border-top:2px solid #26303a;padding-top:14px;font-size:17px;line-height:1.6}
 </style>
 </head>
 <body>
 <main>
-  <p class="kicker">Rowmend</p>
-  <h1>Your month of sales, in columns that add up.</h1>
-  <p class="lede">For solo online sellers who reconcile sales by hand: one messy sales spreadsheet in, one clean ledger out.</p>
-  <p class="price">$14 per file · up to 2,000 rows</p>
+  <p class="kicker">Already There</p>
+  <h1>The scuff was <em>already there.</em></h1>
+  <p class="lede">For renters moving out: move-in + move-out photos, one dated room-by-room record.</p>
+  <p class="price">$12 per home · up to 60 photos</p>
   <div class="example">
     <h2>Example — invented for this page</h2>
-    <div class="rows">Before:
-12 Mar — mug x2 — 18
-<span class="dup">12 Mar — mug x2 — 18</span>
-13/3 candle 9 ??
-After:
-<span class="clean">12 Mar 2026 | Mug | 2 | $18.00</span>
-13 Mar 2026 | Candle | — | $9.00 | <span class="flag">payment unclear</span></div>
-    <p class="log">Change log: “1 duplicate removed · dates unified to one format · 1 row flagged for you, not guessed.”</p>
-  </div>
-  <div class="cols">
-    <div class="card">
-      <h2>You give</h2>
-      <p>One CSV or XLSX export of your sales, exactly as it comes out of your shop. Mixed dates and repeated rows are fine.</p>
+    <div class="walls">
+      <div class="wall">
+        <svg viewBox="0 0 200 130" role="img" aria-label="Kitchen wall at move-in, scuff circled">
+          <rect x="8" y="8" width="184" height="114" rx="6" fill="#efe7d7"/>
+          <rect x="118" y="24" width="52" height="66" fill="#cfe0e8" stroke="#26303a" stroke-width="3"/>
+          <line x1="144" y1="24" x2="144" y2="90" stroke="#26303a" stroke-width="3"/>
+          <path d="M52 66 q10 -8 20 0 q-10 6 -20 0" fill="none" stroke="#7a6a52" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="62" cy="66" r="22" fill="none" stroke="#b4552d" stroke-width="3" stroke-dasharray="5 4"/>
+          <line x1="8" y1="106" x2="192" y2="106" stroke="#c9b995" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="wall">
+        <svg viewBox="0 0 200 130" role="img" aria-label="Same kitchen wall at move-out, same scuff circled">
+          <rect x="8" y="8" width="184" height="114" rx="6" fill="#efe7d7"/>
+          <rect x="118" y="24" width="52" height="66" fill="#cfe0e8" stroke="#26303a" stroke-width="3"/>
+          <line x1="144" y1="24" x2="144" y2="90" stroke="#26303a" stroke-width="3"/>
+          <path d="M52 66 q10 -8 20 0 q-10 6 -20 0" fill="none" stroke="#7a6a52" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="62" cy="66" r="22" fill="none" stroke="#b4552d" stroke-width="3" stroke-dasharray="5 4"/>
+          <circle cx="96" cy="44" r="4" fill="#26303a"/>
+          <line x1="8" y1="106" x2="192" y2="106" stroke="#c9b995" stroke-width="4"/>
+        </svg>
+      </div>
     </div>
-    <div class="card">
-      <h2>You get back</h2>
-      <p>One clean CSV ledger plus a short change log listing every removed or changed row, by the next business day.</p>
-    </div>
+    <p class="rows">Kitchen wall — move-in, Mar 2024: scuff left of window. Move-out, Nov 2025: same scuff, same place. <b>Pre-existing.</b> <span class="new">New: one nail hole by the door, listed, not hidden.</span></p>
   </div>
-  <p class="rule">Rows we cannot read with confidence are flagged, never guessed. A ledger you cannot trust is just a prettier mess.</p>
+  <p class="gives">You give both photo sets, exactly as taken. You get matched pairs, a change list, and uncertain marks flagged, never guessed.</p>
 </main>
 </body>
 </html>
